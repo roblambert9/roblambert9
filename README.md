@@ -1,21 +1,21 @@
-# Robert Lambert
+# Rob Lambert — Nano Empire AI
 
-Ottawa. Python. Document automation for government and healthcare workflows.
-
-I turn RFP/SOW PDFs and other compliance-heavy documents into structured, page-cited output.
+Building autonomous AI revenue systems that operate while I sleep.
 
 ## What I ship
 
-- **RFP Teardown Engine** — government RFP/SOW PDFs → page-cited compliance matrix (Excel/JSON). Deterministic extraction of shall / must / will and French doit / devra, optional LLM enrichment, FastAPI + pytest.
-  - Live: [nanoempireai.com](https://nanoempireai.com)
-- **nano-empire-tollbooth** — MIT-licensed metering decorator + CLI on PyPI.
-  - `pip install nano-empire-tollbooth`
-  - [GitHub](https://github.com/roblambert9/nano-empire-tollbooth) · [PyPI](https://pypi.org/project/nano-empire-tollbooth/)
+| Repo | What it does |
+|---|---|
+| [x402-vercel-gateway](https://github.com/roblambert9/x402-vercel-gateway) | FastAPI endpoints protected by x402 micropayment rail |
+| [nano-empire-tollbooth](https://github.com/roblambert9/nano-empire-tollbooth) | Monetize any Python function with one decorator |
+| [nano-x402-client](https://github.com/roblambert9/nano-x402-client) | Agent SDK for x402 PaymentRequired protocol |
+| [signal-desk](https://github.com/roblambert9/signal-desk) | Weekday market briefing engine |
 
-## Background
+## Stack
 
-8+ years in government and healthcare program operations (Ministry of the Solicitor General, hospital / long-term care). The tools are built for the document work that job created.
+Python · FastAPI · Solana · x402 · Vercel · Next.js · SQLite
 
-## Contact
+## Links
 
-[roblambert9@gmail.com](mailto:roblambert9@gmail.com) · [nanoempireai.com](https://nanoempireai.com) · Ottawa / Greely, ON
+- Site: [nanoempireai.com](https://nanoempireai.com)
+- Solana treasury: `5pM5w1W5nKU7B8SjuTiz65UAZxs9mCnC6ab1Xs1gSi3`
